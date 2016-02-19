@@ -1,17 +1,17 @@
 This project is a continuation/expansion of JuddMan's Multilayered Map Editor
 
 ### Features As of 1.01
-    3 graphics layers
-    GIF, PNG, JPG images are used as tiles
-    Zoom in or out
-    Scroll by dragging with right mouse button
-    Adjust hue, saturation, and RGB levels to give seasonal, or night time looks to the scene.
-    Undo/Redo
-    Resizeable map on the fly
-    32x32 grid
-    Maps save as simple text files with numbers - easy to parse.
-    Easy to make tile sets - Just drop the image files you want onto the tileset pane.
-    Transparent GIF, translucent PNG supported, hardware accelerated on Java 1.6.10 and higher
+* 3 graphics layers
+* GIF, PNG, JPG images are used as tiles
+* Zoom in or out
+* Scroll by dragging with right mouse button
+* Adjust hue, saturation, and RGB levels to give seasonal, or night time looks to the scene.
+* Undo/Redo
+* Resizeable map on the fly
+* 32x32 grid
+* Maps save as simple text files with numbers - easy to parse.
+* Easy to make tile sets - Just drop the image files you want onto the tileset pane.
+* Transparent GIF, translucent PNG supported, hardware accelerated on Java 1.6.10 and higher
 
 ### Links
 The original development page where most of this information came from
